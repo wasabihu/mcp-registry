@@ -1,0 +1,19 @@
+name: tidyuse
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - calculators
+    - home-improvement
+    - diy
+    - remote
+about:
+  title: TidyUse Calculators
+  description: 43 free home, garden, and DIY calculators plus a searchable calculator directory over zero-auth Streamable HTTP with US & metric math and pre-filled deep links.
+  icon: https://tidyuse.com/assets/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://tidyuse.com/mcp
